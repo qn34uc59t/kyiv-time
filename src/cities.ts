@@ -14,7 +14,7 @@ export interface City {
 /** Never offered, never restored from storage or a shared link. */
 export const EXCLUDED_COUNTRIES = new Set(["RU", "BY", "IR", "KP", "AF"])
 
-export const MAX_EXTRA = 4
+export const MAX_EXTRA = 6
 export const KYIV_ID = "kyiv-ua"
 
 const regions = new Intl.DisplayNames(["en"], { type: "region" })

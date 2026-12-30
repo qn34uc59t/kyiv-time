@@ -21,7 +21,7 @@ type Rgb = [number, number, number]
 
 const CORAL: Rgb = [0.93, 0.42, 0.35]
 const LIGHT = { dark: 0, baseColor: [1, 0.99, 0.97] as Rgb, glowColor: [0.96, 0.94, 0.91] as Rgb, mapBrightness: 7 }
-const NIGHT = { dark: 1, baseColor: [0.32, 0.29, 0.27] as Rgb, glowColor: [0.1, 0.09, 0.08] as Rgb, mapBrightness: 5 }
+const NIGHT = { dark: 1, baseColor: [0.3, 0.3, 0.3] as Rgb, glowColor: [0.09, 0.09, 0.09] as Rgb, mapBrightness: 5 }
 
 const HOME_LAT = 50.45
 const HOME_LON = 30.52

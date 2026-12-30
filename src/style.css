@@ -14,9 +14,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #161412;
-    --ink: #f2ece4;
-    --ink-soft: #9a9086;
+    --paper: #141414;
+    --ink: #ededed;
+    --ink-soft: #929292;
     --coral: #f27d6c;
   }
 }
@@ -604,6 +604,10 @@ html:has(dialog[open]) { overflow: hidden; }
   }
 
   main:has(.globe:not([hidden])) > .panel { grid-column: 2; }
+
+  /* Five or six cities: closer rows, so they all fit above the scrubber. */
+  .rows:has(li:nth-child(5)) { margin-top: 28px; }
+  .rows:has(li:nth-child(5)) li { margin-bottom: 12px; }
 
   main:has(.globe:not([hidden])) > .globe {
     grid-column: 1;

@@ -15,8 +15,8 @@ describe("cities", () => {
     expect(searchCities("japan", []).length).toBeGreaterThan(0)
   })
   it("sanitizes ids: unknown, duplicate, Kyiv, junk, and cap", () => {
-    const ids = sanitizeIds(["nope", "kyiv-ua", "tokyo-jp", "tokyo-jp", 5, "london-gb", "warsaw-pl", "paris-fr", "rome-it"])
-    expect(ids).toEqual(["tokyo-jp", "london-gb", "warsaw-pl", "paris-fr"])
+    const ids = sanitizeIds(["nope", "kyiv-ua", "tokyo-jp", "tokyo-jp", 5, "london-gb", "warsaw-pl", "paris-fr", "rome-it", "lisbon-pt", "madrid-es"])
+    expect(ids).toEqual(["tokyo-jp", "london-gb", "warsaw-pl", "paris-fr", "rome-it", "lisbon-pt"])
     expect(ids.length).toBe(MAX_EXTRA)
     expect(sanitizeIds("x")).toEqual([])
   })

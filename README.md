@@ -2,7 +2,7 @@
 
 **Open it: https://qn34uc59t.github.io/kyiv-time/**
 
-Scheduling happens in Kyiv time; your team is everywhere. Track Kyiv against up to 4 cities, scrub Kyiv time to plan a call, and add it to your phone's home screen as an app. Nothing to install and no account.
+Scheduling happens in Kyiv time; your team is everywhere. Track Kyiv against up to 6 cities, scrub Kyiv time to plan a call, and add it to your phone's home screen as an app. Nothing to install and no account.
 
 - Search a city, and each row shows its local time, how far it is from Kyiv, and whether it's today or tomorrow there.
 - Drag the slider to plan: pick a Kyiv time and every city updates, daylight saving included.

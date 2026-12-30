@@ -83,7 +83,6 @@ const rowMeta = (at: Date, tz: string) =>
 
 const motionOK = () => !matchMedia("(prefers-reduced-motion: reduce)").matches
 const EASE = "cubic-bezier(0.4, 0, 0.2, 1)"
-const ROW_GAP = 28
 const BLUR = "blur(8px)"
 
 const gripFor = (id: string, name: string) =>
@@ -107,11 +106,12 @@ const liveRows = () => [...rowsEl.querySelectorAll<HTMLLIElement>("li:not([data-
 function enterRow(li: HTMLElement) {
   if (!motionOK()) return
   const h = li.getBoundingClientRect().height
+  const gap = getComputedStyle(li).marginBottom
   li.style.overflow = "hidden"
   li.animate(
     [
       { height: "0px", marginBottom: "0px", opacity: 0, filter: BLUR },
-      { height: `${h}px`, marginBottom: `${ROW_GAP}px`, opacity: 1, filter: "blur(0px)" },
+      { height: `${h}px`, marginBottom: gap, opacity: 1, filter: "blur(0px)" },
     ],
     { duration: 380, easing: EASE },
   ).finished.then(() => (li.style.overflow = ""), () => (li.style.overflow = ""))
@@ -123,10 +123,11 @@ function leaveRow(li: HTMLElement) {
   li.inert = true
   if (!motionOK()) return li.remove()
   const h = li.getBoundingClientRect().height
+  const gap = getComputedStyle(li).marginBottom
   li.style.overflow = "hidden"
   li.animate(
     [
-      { height: `${h}px`, marginBottom: `${ROW_GAP}px`, opacity: 1, filter: "blur(0px)" },
+      { height: `${h}px`, marginBottom: gap, opacity: 1, filter: "blur(0px)" },
       { height: "0px", marginBottom: "0px", opacity: 0, filter: BLUR },
     ],
     { duration: 320, easing: EASE, fill: "forwards" },
